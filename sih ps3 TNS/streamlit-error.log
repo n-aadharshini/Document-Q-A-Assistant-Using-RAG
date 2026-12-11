@@ -1,0 +1,2 @@
+2026-12-11 16:04:31.246 Uvicorn server started on :::8501
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 2029.59it/s]
